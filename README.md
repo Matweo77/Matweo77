@@ -37,7 +37,7 @@
 
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=django,flask,react,tailwind,bootratp" />
+    <img src="https://skillicons.dev/icons?i=django,flask,fastapi,react,ts,tailwind,bootratp" />
   </a>
 
 
@@ -53,7 +53,7 @@
 
 
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,bitbucket,bash,vscode,idea,npm,notion,html,css," />
+    <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,bitbucket,discord,bash,vscode,windows,idea,npm,notion,html,css," />
   </a>
 
 
